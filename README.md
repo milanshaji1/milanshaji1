@@ -2,7 +2,7 @@
 
 I build data and AI systems, test whether they work, and publish the answer either way.
 
-I'm finishing Data Science and Business at QUT, and looking for a graduate or junior role as a data analyst or data scientist from **February 2027**. I live on the Gold Coast and I'm open to relocating within Australia.
+I'm a Data Science and Business graduate from QUT, open to roles in data, AI and business from **February 2027**. I live on the Gold Coast and I'm happy to relocate within Australia.
 
 **[Portfolio and résumé →](https://milanshaji.com)**
 
