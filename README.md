@@ -1,43 +1,34 @@
 # Milan Shaji
 
-I build data and AI systems that check their outputs before publishing.
+I build data and AI systems, test whether they work, and publish the answer either way.
 
-Final-year Data Science & Business student at QUT, graduating in 2026. Seeking graduate roles in data science, analytics, and AI from **February 2027**. Available for relocation within Australia.
+I'm finishing Data Science and Business at QUT, and looking for a graduate or junior role as a data analyst or data scientist from **February 2027**. I live on the Gold Coast and I'm open to relocating within Australia.
 
-**[Portfolio, project write-ups & résumé →](https://milanshaji.com)**
+**[Portfolio and résumé →](https://milanshaji.com)**
 
 ### Featured projects
 
-**[Gold Coast Crash Hotspots](https://github.com/milanshaji1/gold-coast-transport-evidence) — Where should road-safety investigation start on the Gold Coast?**
+**[Gold Coast Crash Hotspots](https://github.com/milanshaji1/gold-coast-transport-evidence)**: where should road-safety investigation start on the Gold Coast? **[Open the dashboard →](https://milanshaji.com/gold-coast-transport-evidence/)**
 
-An independent study of 8,142 casualty crashes from 2020 to 2024, using Queensland Government open data. **[Open the dashboard →](https://milanshaji.com/gold-coast-transport-evidence/)**
+- I ranked 500 m squares by their serious crashes in 2021–2023, using Queensland Government open data. The top 20 cover 0.35% of the city and held **55 of the 695 serious crashes in 2024**, about 23 times their share by area. In 2025 the same squares held 40 of 661.
+- Most of those squares are on state roads, so I added a separate list for the roads the council manages. 2025 was its first test on new data. It caught 38 of 365 serious crashes on council roads, twice as many as the combined list.
+- Python and SQL, a spatial check in BigQuery, and a Power BI report on a star schema with DAX measures.
 
-- Ranked 500 m squares on 2021–2023 and checked the ranking against 2024, which was kept aside: the top 20 squares cover 0.35% of the city but held **55 of 695 serious crashes**, about 23 times their share by area.
-- Split the shortlist by road manager. A council-roads list caught 40 of 384 serious crashes on council roads, against 24 for the combined list.
-- Python and SQL, a BigQuery spatial check, and a Power BI report on a star schema with DAX measures.
+**[Dispatch](https://github.com/milanshaji1/dispatch)**: a daily brief on Australia's electricity market, checked against its own data.
 
-**[Dispatch](https://github.com/milanshaji1/dispatch) — AI analyst for Australia’s electricity grid**
+- A LightGBM model flags the regions most at risk of a price spike. Allowed to flag one region-day in five, it caught **69% of spike days in the backtest**, against 58% for the best baseline. In the six months after that it caught 49%, against 46%. The README explains the drop.
+- Claude writes the brief, and every figure it cites is re-run against the database before anything is published. From 3 July to 24 December 2026 it published 159 of them.
 
-Predicts electricity price spikes and generates daily market briefs with figures checked against source data.
+**[PaperTrail](https://github.com/milanshaji1/paper-trail)**: a stock screener that tests its own advice.
 
-- Evaluated on 1M+ rows of AEMO data: **71% spike recall versus 58% for the baseline**, at the same 20% alert budget.
-- Checks the AI analyst’s numerical citations against the database before publishing; passed all 30 cases in its evaluation set.
+- It rates about 1,550 US stocks and 50 cryptocurrencies, replays its rules over past prices, and trades them forward with simulated money next to an index fund.
+- The ratings haven't beaten the index fund. On 200 random groups of stocks over 14 months, the best of its three risk settings came out ahead in 40.
+- A second strategy, momentum, went from 39.6% a year to 15.1% once I took the hindsight out of the list of stocks it could choose from.
 
-**[PaperTrail](https://github.com/milanshaji1/paper-trail) — Stock screener with backtesting and paper trading**
+**[Gesture Canvas](https://github.com/milanshaji1/gesture-canvas)**: a particle scene that follows your hand, and that you change by typing. Claude turns a phrase such as "make it blue and slow" into settings, and they have to pass a strict check before anything changes.
 
-Screens approximately 1,550 US stocks and 50 cryptocurrencies, then tests its signals against an SPY benchmark.
-
-- Built backtesting and forward paper-trading engines with look-ahead-bias guards.
-- Testing uncovered three bugs that inflated returns by over 30 percentage points. After correction, the signals underperformed buy-and-hold—a result reported in the app.
-
-**[gesture-canvas](https://github.com/milanshaji1/gesture-canvas) — Hand tracking meets AI-directed graphics**
-
-A TouchDesigner particle scene controlled by webcam gestures and natural-language instructions. Claude’s scene commands must pass schema validation before they can affect the visuals.
-
-**[handtracked-vfx](https://github.com/milanshaji1/handtracked-vfx) — Gesture-controlled video effects**
-
-MediaPipe hand tracking controls three live video-filter panels in TouchDesigner, with each panel responding to a different pair of fingers.
+**[Handtracked VFX](https://github.com/milanshaji1/handtracked-vfx)**: three live video filters stretched between the fingertips of your two hands, made in TouchDesigner.
 
 ### Tools I work with
 
-Python · SQL · R · PyTorch · JavaScript / Node.js · Power BI / DAX · BigQuery · Tableau · TouchDesigner · MediaPipe · AWS basics
+Python · SQL · R · Power BI / DAX · Tableau · BigQuery · PyTorch · JavaScript / Node.js · AWS (S3, EC2) · TouchDesigner
